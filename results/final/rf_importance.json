@@ -1,0 +1,22 @@
+{
+  "Post image: colour": {
+    "share": 0.3097791658583353,
+    "n_features": 54
+  },
+  "Post image: HOG": {
+    "share": 0.20653857202079667,
+    "n_features": 324
+  },
+  "Pre image: colour": {
+    "share": 0.17541381294921213,
+    "n_features": 54
+  },
+  "Change: colour": {
+    "share": 0.18154927608566945,
+    "n_features": 54
+  },
+  "Change: HOG": {
+    "share": 0.12671917308598646,
+    "n_features": 324
+  }
+}

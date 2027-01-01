@@ -1,0 +1,14 @@
+# publish only code and small result files
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/src/
+!/results/
+__pycache__/
+src/fill_report.py
+*.pt
+*.npy
+*.npz
+*.joblib
+log*.txt

@@ -1,0 +1,98 @@
+[
+  {
+    "leaf": 2,
+    "max_features": "sqrt",
+    "data": "all",
+    "val_macro_f1": 0.39750634655099415
+  },
+  {
+    "leaf": 2,
+    "max_features": "sqrt",
+    "data": "undersample",
+    "val_macro_f1": 0.5214595752553939
+  },
+  {
+    "leaf": 2,
+    "max_features": 0.1,
+    "data": "all",
+    "val_macro_f1": 0.421763820283808
+  },
+  {
+    "leaf": 2,
+    "max_features": 0.1,
+    "data": "undersample",
+    "val_macro_f1": 0.5492097872207442
+  },
+  {
+    "leaf": 10,
+    "max_features": "sqrt",
+    "data": "all",
+    "val_macro_f1": 0.5509323338028302
+  },
+  {
+    "leaf": 10,
+    "max_features": "sqrt",
+    "data": "undersample",
+    "val_macro_f1": 0.5880446122073125
+  },
+  {
+    "leaf": 10,
+    "max_features": 0.1,
+    "data": "all",
+    "val_macro_f1": 0.5615506763207236
+  },
+  {
+    "leaf": 10,
+    "max_features": 0.1,
+    "data": "undersample",
+    "val_macro_f1": 0.5925492121526119
+  },
+  {
+    "leaf": 30,
+    "max_features": "sqrt",
+    "data": "all",
+    "val_macro_f1": 0.585017321230483
+  },
+  {
+    "leaf": 30,
+    "max_features": "sqrt",
+    "data": "undersample",
+    "val_macro_f1": 0.5652883831271067
+  },
+  {
+    "leaf": 30,
+    "max_features": 0.1,
+    "data": "all",
+    "val_macro_f1": 0.5922431327665505
+  },
+  {
+    "leaf": 30,
+    "max_features": 0.1,
+    "data": "undersample",
+    "val_macro_f1": 0.571032970909548
+  },
+  {
+    "leaf": 80,
+    "max_features": "sqrt",
+    "data": "all",
+    "val_macro_f1": 0.5570657244060924
+  },
+  {
+    "leaf": 80,
+    "max_features": "sqrt",
+    "data": "undersample",
+    "val_macro_f1": 0.5327790840500175
+  },
+  {
+    "leaf": 80,
+    "max_features": 0.1,
+    "data": "all",
+    "val_macro_f1": 0.5667207292770903
+  },
+  {
+    "leaf": 80,
+    "max_features": 0.1,
+    "data": "undersample",
+    "val_macro_f1": 0.5454582456179722
+  }
+]

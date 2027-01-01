@@ -1,0 +1,21 @@
+{
+  "rf": {
+    "binary_precision": 0.6131789352500506,
+    "binary_recall": 0.7866916435901613,
+    "binary_f1": 0.6891818395310155,
+    "seed_pair_agreement": 0.9703674461738978
+  },
+  "cnn_a": {
+    "binary_precision": 0.8220527019038761,
+    "binary_recall": 0.8815225063799751,
+    "binary_f1": 0.8507409584149808,
+    "seed_pair_agreement": 0.9638882622753591
+  },
+  "cnn_b": {
+    "binary_precision": 0.8246073078933546,
+    "binary_recall": 0.8858934679915295,
+    "binary_f1": 0.8541007224680587,
+    "seed_pair_agreement": 0.9658495626237561
+  },
+  "a_b_agreement": 0.9496014737950222
+}

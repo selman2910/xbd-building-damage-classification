@@ -1,0 +1,17 @@
+{
+  "model": "post",
+  "epochs": 6,
+  "patience": 3,
+  "lr": 0.0001,
+  "batch": 64,
+  "max_minutes": 1000000000.0,
+  "workers": 6,
+  "seed": 42,
+  "weighting": "balanced",
+  "crops": "crops",
+  "train_frac": 1.0,
+  "out": "tuning/lr1e-4_post",
+  "no_test": true,
+  "best_val_macro_f1": 0.6996423513538104,
+  "epochs_run": 6
+}

@@ -1,0 +1,169 @@
+{
+  "model": "tuning/lr1e-4_post",
+  "split": "val",
+  "macro_f1": 0.6996423513538104,
+  "accuracy": 0.820431521150723,
+  "per_class": {
+    "no-damage": {
+      "precision": 0.9485073732166407,
+      "recall": 0.87169457910974,
+      "f1-score": 0.9084802204742493,
+      "support": 18152.0
+    },
+    "minor-damage": {
+      "precision": 0.3835616438356164,
+      "recall": 0.5477990217874611,
+      "f1-score": 0.451199414026735,
+      "support": 2249.0
+    },
+    "major-damage": {
+      "precision": 0.5949320602276901,
+      "recall": 0.6823925863521483,
+      "f1-score": 0.6356680400235433,
+      "support": 2374.0
+    },
+    "destroyed": {
+      "precision": 0.7836671802773497,
+      "recall": 0.8237771298995789,
+      "f1-score": 0.8032217308907138,
+      "support": 3087.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      15823,
+      1467,
+      458,
+      404
+    ],
+    [
+      348,
+      1232,
+      526,
+      143
+    ],
+    [
+      184,
+      415,
+      1620,
+      155
+    ],
+    [
+      327,
+      98,
+      119,
+      2543
+    ]
+  ],
+  "per_disaster": {
+    "guatemala-volcano": {
+      "n": 86,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.3069124423963133,
+      "accuracy": 0.8604651162790697
+    },
+    "hurricane-florence": {
+      "n": 791,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.476717038709138,
+      "accuracy": 0.8836915297092288
+    },
+    "hurricane-harvey": {
+      "n": 3709,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.47559658298762986,
+      "accuracy": 0.6500404421677002
+    },
+    "hurricane-matthew": {
+      "n": 1733,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.4464091629943301,
+      "accuracy": 0.5308713214079631
+    },
+    "hurricane-michael": {
+      "n": 3346,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.5140851451630695,
+      "accuracy": 0.5794979079497908
+    },
+    "mexico-earthquake": {
+      "n": 5949,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage"
+      ],
+      "macro_f1": 0.3315022958393194,
+      "accuracy": 0.9890737939149437
+    },
+    "midwest-flooding": {
+      "n": 1564,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.4506357594322142,
+      "accuracy": 0.9456521739130435
+    },
+    "palu-tsunami": {
+      "n": 5414,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.512730443545521,
+      "accuracy": 0.8961950498707055
+    },
+    "santa-rosa-wildfire": {
+      "n": 1677,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.49275193015687313,
+      "accuracy": 0.9314251639833036
+    },
+    "socal-fire": {
+      "n": 1593,
+      "classes_present": [
+        "no-damage",
+        "minor-damage",
+        "major-damage",
+        "destroyed"
+      ],
+      "macro_f1": 0.43303076754163705,
+      "accuracy": 0.8775894538606404
+    }
+  }
+}

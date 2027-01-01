@@ -1,0 +1,8 @@
+{
+  "note": "Frozen after tuning on validation only (see results/tuning). Written before any final model was trained.",
+  "seeds": [42, 43, 44],
+  "crops": "crops_ctx",
+  "tta": true,
+  "cnn_args": ["--crops", "crops_ctx", "--weighting", "sqrt", "--epochs", "6"],
+  "rf": {"leaf": 30, "max_features": 0.1, "undersample": false}
+}
